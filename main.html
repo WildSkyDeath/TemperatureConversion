@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<body>
+<div class="opend">
+  <button class="openDia" button id="openDialog">Open Temperature Converter</button>
+</div>
+<div class="dialog" id="myDialog">
+  <div class="border1"><b>Temperature Convertion</b></div>
+  <div class="image1"><img class="bg" img src="bg temp.jpg" height="500"></div>
+<div class="conversionbtn"><button class="conv" button id="myBtn">Convertion</button></div>
+
+<div id="myModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <p style="text-align: center;"><b>Type a value in the Fahrenheit field to convert the value to Celsius:</b></p>
+    
+    <p>
+      <label>Fahrenheit</label>
+      <input id="inputFahrenheit" type="number" placeholder="Fahrenheit" oninput="temperatureConverterCelcius(this.value)" onchange="temperatureConverterCelcius(this.value)">
+    </p>
+    <p>Celcius: <span id="outputCelcius"></span></p>
+    <p>
+        <label>Celcius</label>
+        <input id="inputCelcius" type="number" placeholder="Celcius" oninput="temperatureConverterFahrenheit(this.value)" onchange="temperatureConverterFahrenheit(this.value)">
+      </p>
+      <p>Fahrenheit: <span id="outputFahrenheit"></span></p>
+
+    <button id="resetDialog" class="reset">Reset</button>
+  </div>
+</div>
+</div>
+<div class="closed"><button class="closeDia" button id="closeDialog">Close</button></div>
+<script src="funtions.js"></script>
+</body>
+</html>
